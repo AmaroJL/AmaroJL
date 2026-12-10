@@ -4,8 +4,7 @@ Graduando em **Ciência da Computação (Bacharelado)** pela **Universidade Fede
 
 <div>
   <a href="https://github.com/AmaroJL">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=AmaroJL&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmaroJL&layout=compact&langs_count=6&theme=tokyonight"/>
+    <img src="https://ghchart.rshah.org/7aa2f7/AmaroJL" alt="Gráfico de contribuições de AmaroJL" />
   </a>
 </div>
 
