@@ -29,7 +29,7 @@ Graduando em **Ciência da Computação (Bacharelado)** pela **Universidade Fede
 
 <br>
 
-### 🚀 Experiências e Atuação
+### 💻 Experiências e Atuação
 - **PNAAT — Intensivo Maker:** Desenvolvimento de soluções de **IoT** com microcontroladores **ESP32-S3** e sensores (C) e aplicações de **Edge AI** em **Raspberry Pi** com câmeras e sensores (MicroPython / Python).
 - **Calag.io (Empresa Júnior):** Membro voluntário da equipe comercial, atuando na prospecção de clientes, pesquisa de mercado e negociação de soluções de software.
 - **PROGRAD / UFCA (Bolsista PAP):** Manutenção do portal institucional, gestão de conteúdo e produção gráfica de materiais oficiais (como o FAQ do ENADE 2026).
